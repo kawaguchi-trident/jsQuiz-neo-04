@@ -98,8 +98,17 @@
         });
       };
 
-      // ===== ここから下があなたの課題です =====
-      //
+
+      buttons.forEach(function (btn) {
+       btn.addEventListener('click', function () {
+            const genre = btn.getAttribute('data-genre');
+            if (genre) {
+              filterItems(genre);
+            } else {
+              showAllItems();
+            }
+          });
+        });
       // students/{あなたの学籍番号}/index.html にコピーして提出してください。
       //
       // やること:
